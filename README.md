@@ -47,15 +47,15 @@ Stop the server with `Ctrl+C` — logs a clean `event=shutdown` and exits.
 
 **Server startup on Ubuntu**
 
-![startup](immages/01_startup.png)
+![startup](images/01_startup.png)
 
 **Connection attempts from Kali Linux — netcat and nmap -sV**
 
-![kali attack](screenshots/02_kali_attack.png)
+![kali attack](images/02_kali_attack.png)
 
 **Log output after both tests**
 
-![log output](screenshots/03_log_output.png)
+![log output](images/03_log_output.png)
 
 ---
 
